@@ -1,5 +1,8 @@
 ---
-import Settings from '../../data/settings.json';
+import Layout from '../layouts/Layout.astro';
+import { getSiteSettings } from '../data/storyblok';
+
+const Settings = await getSiteSettings();
 ---
 
 <Layout>

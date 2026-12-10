@@ -1,15 +1,19 @@
 ---
-import { getEntry } from 'astro:content';
+interface Props {
+	links: Array<{ title: string; url: string }>;
+}
+
+const { links } = Astro.props;
 ---
 
 <ul class="nav-links">
-	{#each links as link}
-	<li>
-		<a href={link.url} class="nav-link">
-			{link.title}
-		</a>
-	</li>
-	{/each}
+	{links.map((link) => (
+		<li>
+			<a href={link.url} class="nav-link">
+				{link.title}
+			</a>
+		</li>
+	))}
 </ul>
 
 <style>

@@ -1,0 +1,17 @@
+---
+const editorUrl = import.meta.env.STORYBLOK_EDITOR_URL || 'https://app.storyblok.com';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta http-equiv="refresh" content={`0; url=${editorUrl}`} />
+		<title>Storyblok Dashboard</title>
+	</head>
+	<body>
+		<p>Opening the Storyblok dashboard…</p>
+		<a href={editorUrl}>Open Storyblok</a>
+	</body>
+</html>

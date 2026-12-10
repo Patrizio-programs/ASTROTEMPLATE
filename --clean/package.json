@@ -12,6 +12,9 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.5.0"
+    "@astrojs/node": "^11.2.0",
+    "@storyblok/astro": "^11.0.1",
+    "astro": "^7.5.0",
+    "storyblok-js-client": "^7.9.1"
   }
 }

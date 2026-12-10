@@ -1,10 +1,8 @@
 ---
 import astroLogo from '../assets/astro.svg';
 import background from '../assets/background.svg';
-import NavLinks from '../components/NavLinks.astro';
-import SocialLinks from '../components/SocialLinks.astro';
-import Settings from '../../data/settings.json';
-import NavData from '../../data/nav.json';
+import { getSiteSettings } from '../data/storyblok';
+const Settings = await getSiteSettings();
 ---
 
 <div id="container">
@@ -18,7 +16,6 @@ import NavData from '../../data/nav.json';
 				{Settings.siteTitle}
 			</h1>
 			<section id="links">
-				<NavLinks links={NavData.links} />
 				<a class="button" href="https://docs.astro.build">
 					Read our docs
 				</a>

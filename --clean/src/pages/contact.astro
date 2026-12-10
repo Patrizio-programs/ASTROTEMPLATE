@@ -1,5 +1,8 @@
 ---
-import Settings from '../../data/settings.json';
+import Layout from '../layouts/Layout.astro';
+import { getSiteSettings } from '../data/storyblok';
+
+const Settings = await getSiteSettings();
 ---
 
 <Layout>
@@ -13,12 +16,12 @@ import Settings from '../../data/settings.json';
 			<div class="grid grid-cols-1 gap-4 md:grid-cols-2 max-w-2xl">
 				<div>
 					<h3>Contact Information</h3>
-					<p><strong>Email:</strong> {{settings.contactEmail}}</p>
-					<p><strong>Phone:</strong> {{settings.phone}}</p>
+					<p><strong>Email:</strong> {Settings.contactEmail}</p>
+					<p><strong>Phone:</strong> {Settings.phone}</p>
 				</div>
 				<div>
 					<h3>Address</h3>
-					<p>{{settings.address}}</p>
+					<p>{Settings.address}</p>
 				</div>
 			</div>
 
