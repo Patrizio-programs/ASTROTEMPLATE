@@ -1,0 +1,83 @@
+---
+import Settings from '../../data/settings.json';
+---
+
+<Layout>
+	<slot />
+	<div class="max-w-2xl mx-auto py-12">
+		<h1 class="text-3xl font-bold mb-6">{Settings.siteTitle}</h1>
+
+		<section class="prose max-w-none">
+			<h2>Contact Us</h2>
+
+			<div class="grid grid-cols-1 gap-4 md:grid-cols-2 max-w-2xl">
+				<div>
+					<h3>Contact Information</h3>
+					<p><strong>Email:</strong> {{settings.contactEmail}}</p>
+					<p><strong>Phone:</strong> {{settings.phone}}</p>
+				</div>
+				<div>
+					<h3>Address</h3>
+					<p>{{settings.address}}</p>
+				</div>
+			</div>
+
+			<div class="mt-8">
+				<h3>Send Us a Message</h3>
+				<form>
+					<div class="input-group mb-4">
+						<label>Name</label>
+						<input type="text" required />
+					</div>
+					<div class="input-group mb-4">
+						<label>Email</label>
+						<input type="email" required />
+					</div>
+					<div class="input-group mb-4">
+						<label>Message</label>
+						<textarea rows="4" required></textarea>
+					</div>
+					<button type="submit" class="button inline-block mt-6">
+						Send Message
+					</button>
+				</form>
+			</div>
+		</section>
+	</div>
+</Layout>
+
+<style>
+	.prose input,
+	.prose textarea {
+		width: 100%;
+		padding: 10px;
+		background: #f1f5f9;
+		border: 1px solid #cbd5e1;
+		border-radius: 6px;
+		font-size: 14px;
+		margin-bottom: 12px;
+	}
+
+	.prose input:focus,
+	.prose textarea:focus {
+		outline: none;
+		border-color: #3245ff;
+		box-shadow: 0 0 0 3px rgba(50, 69, 255, 0.15);
+	}
+
+	.prose a.button {
+		display: inline-block;
+		padding: 10px 20px;
+		background: linear-gradient(135deg, #3245ff, #bc52ee);
+		color: white;
+		border-radius: 6px;
+		text-decoration: none;
+		font-weight: 500;
+		transition: transform 0.2s, box-shadow 0.2s;
+	}
+
+	.prose a.button:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 4px 12px rgba(50, 69, 255, 0.3);
+	}
+</style>

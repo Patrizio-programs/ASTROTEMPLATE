@@ -1,0 +1,65 @@
+---
+import Settings from '../../data/settings.json';
+---
+
+<Layout>
+	<slot />
+	<div class="max-w-2xl mx-auto py-12">
+		<h1 class="text-3xl font-bold mb-6">{Settings.siteTitle}</h1>
+
+		<section class="prose max-w-none">
+			<h2>Our Services</h2>
+
+			<h3 class="text-2xl font-semibold mb-4">Web Development</h3>
+			<p>
+				Custom website development tailored to your business needs. We build
+				fast, responsive, and modern websites using the latest technologies.
+			</p>
+
+			<h3 class="text-2xl font-semibold mb-4">Digital Marketing</h3>
+			<p>
+				Grow your online presence with our digital marketing services. From
+				SEO to social media management, we help you reach your target audience.
+			</p>
+
+			<h3 class="text-2xl font-semibold mb-4">Brand Design</h3>
+			<p>
+				Professional brand identity design including logos, color schemes, and
+				visual assets that represent your business uniquely.
+			</p>
+
+			<a href="/contact" class="button inline-block mt-6">
+				Get in Touch
+			</a>
+		</section>
+	</div>
+</Layout>
+
+<style>
+	.prose h2,
+	.prose h3 {
+		color: #1e293b;
+	}
+
+	.prose p {
+		line-height: 1.8;
+		color: #64748b;
+		margin-bottom: 1.5em;
+	}
+
+	.prose a.button {
+		display: inline-block;
+		padding: 10px 20px;
+		background: linear-gradient(135deg, #3245ff, #bc52ee);
+		color: white;
+		border-radius: 6px;
+		text-decoration: none;
+		font-weight: 500;
+		transition: transform 0.2s, box-shadow 0.2s;
+	}
+
+	.prose a.button:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 4px 12px rgba(50, 69, 255, 0.3);
+	}
+</style>

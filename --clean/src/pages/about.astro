@@ -1,0 +1,42 @@
+---
+import Settings from '../../data/settings.json';
+---
+
+<Layout>
+	<slot />
+	<div class="max-w-2xl mx-auto py-12">
+		<h1 class="text-3xl font-bold mb-6">{Settings.siteTitle}</h1>
+
+		<section class="prose max-w-none">
+			<h2>About Us</h2>
+			<p>
+				Welcome to {Settings.siteTitle}. We're dedicated to providing excellent
+				services to our customers. Our mission is to help businesses grow and
+				succeed in the digital age.
+			</p>
+			<p class="mt-6">
+				Founded in 2024, we've been helping businesses of all sizes achieve
+				their goals through innovative solutions and dedicated support.
+			</p>
+		</section>
+	</div>
+</Layout>
+
+<style>
+	.prose h2 {
+		color: #1e293b;
+		font-size: 24px;
+		margin-top: 0;
+	}
+
+	.prose p {
+		line-height: 1.8;
+		color: #64748b;
+		margin-bottom: 1.5em;
+	}
+
+	.prose a {
+		color: #3245ff;
+		text-decoration: underline;
+	}
+</style>

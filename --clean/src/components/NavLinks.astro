@@ -1,0 +1,35 @@
+---
+import { getEntry } from 'astro:content';
+---
+
+<ul class="nav-links">
+	{#each links as link}
+	<li>
+		<a href={link.url} class="nav-link">
+			{link.title}
+		</a>
+	</li>
+	{/each}
+</ul>
+
+<style>
+	.nav-links {
+		display: flex;
+		gap: 16px;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	.nav-link {
+		color: #111827;
+		text-decoration: none;
+		font-size: 14px;
+		font-weight: 500;
+		transition: color 0.2s;
+	}
+
+	.nav-link:hover {
+		color: rgb(78, 80, 86);
+	}
+</style>
